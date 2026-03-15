@@ -1,0 +1,36 @@
+## .gitignore para projetos .NET (C# WinForms)
+
+# Artefatos de compilação
+bin/
+obj/
+
+# Builds publicados
+Publish/
+Publish_Portable/
+
+# Preferências locais do Visual Studio
+*.user
+*.suo
+.vs/
+
+# Arquivos de coverage e diagnóstico
+*.coverage
+*.coveragexml
+TestResults/
+
+# NuGet
+*.nupkg
+*.nuget.props
+*.nuget.targets
+packages/
+
+# Logs de build
+*.log
+msbuild.*.cache
+
+# ReSharper / Rider
+.idea/
+*.DotSettings.user
+
+# macOS
+.DS_Store
